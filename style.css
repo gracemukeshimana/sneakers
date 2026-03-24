@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Quicksand", sans-serif;
+}
+
+.nav {
+    display: flex;
+    gap: 330px;
+    justify-content: space-between;
+    background-color: black;
+    height: 70px;
+    align-items: center;
+    color: white;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+}
+
+nav h1{
+    margin-left: 90px;
+    cursor: pointer;
+}
+
+.nav ul{
+    align-items: center;
+    list-style: none;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 50px;
+}
+
+.nav ul li {
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.cart {
+    height: 30px;
+    width: 30px;
+}
+
+/* .hero {
+    display: flex;
+    justify-content: space-between;
+} */
+
+.hero {
+    align-items: center;
+    background-image: url("shoes.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding-top: 180px;
+    padding-bottom: 198px;
+}
+
+.case {
+    padding-left: 40px;
+}
+
+.features {
+    margin-right: 80px;
+}
+
+.features ol {
+    padding-left: 30px;
+}
+
+button {
+    width: 90px;
+    height: 35px;
+    color: black;
+    background-color: white;
+    border-radius: 8px;
+    border-style: none;
+}
+
